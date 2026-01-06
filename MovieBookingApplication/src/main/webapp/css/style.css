@@ -1,0 +1,669 @@
+/* =====================
+   GLOBAL RESET
+===================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: #f5f7fb;
+    color: #1f2933;
+}
+
+/* =====================
+   HEADER / NAVBAR
+===================== */
+.navbar {
+    background: linear-gradient(90deg, #1f2933, #374151);
+    color: white;
+    padding: 14px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar-left {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.brand {
+    font-size: 18px;
+    font-weight: bold;
+    color: #60a5fa;
+}
+
+.nav-links a {
+    color: #e5e7eb;
+    margin-right: 15px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: #60a5fa;
+}
+
+.navbar-center input {
+    width: 260px;
+    padding: 7px 14px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+}
+
+.navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+}
+
+.user-pill {
+    background-color: #22c55e;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    color: white;
+}
+
+/* =====================
+   PAGE CONTENT
+===================== */
+.hero {
+    text-align: center;
+    padding: 40px 20px 20px;
+}
+
+.hero h1 {
+    font-size: 32px;
+    color: #1e40af;
+    margin-bottom: 6px;
+}
+
+.hero p {
+    font-size: 14px;
+    color: #64748b;
+}
+
+.page-title {
+    margin: 0 30px;
+    padding-bottom: 10px;
+    font-size: 26px;
+    color: #1e3a8a;
+}
+
+/* =====================
+   FOOTER
+===================== */
+footer {
+    background-color: #1f2933;
+    color: #cbd5f5;
+    text-align: center;
+    padding: 14px;
+    font-size: 13px;
+    margin-top: 30px;
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+@media (max-width: 768px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 14px 20px;
+    }
+
+    .navbar-center input {
+        width: 100%;
+    }
+}
+/* =========================
+   GLOBAL BODY STYLES
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background-color: #f5f7fb;
+    color: #1f2933;
+    line-height: 1.5;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+.hero {
+    text-align: center;
+    padding: 40px 20px 20px;
+}
+
+.hero h1 {
+    font-size: 32px;
+    color: #1e40af;
+    margin-bottom: 6px;
+}
+
+.hero p {
+    font-size: 14px;
+    color: #64748b;
+}
+
+/* =========================
+   PAGE TITLE
+========================= */
+.page-title {
+	text-align: center;
+    margin: 0 30px;
+    padding-bottom: 10px;
+    font-size: 26px;
+    color: #1e3a8a;
+}
+
+/* =========================
+   MOVIES GRID
+========================= */
+.movies {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    padding: 30px 50px;
+}
+
+/* =========================
+   MOVIE CARD
+========================= */
+.movie-card {
+    background: #ffffff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.movie-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 18px 35px rgba(0,0,0,0.2);
+}
+
+.movie-card img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+}
+
+.movie-info {
+    padding: 16px;
+}
+
+.movie-info h3 {
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.movie-info p {
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.movie-info button {
+    background: linear-gradient(90deg, #6366f1, #8b5cf6);
+    color: #ffffff;
+    border: none;
+    padding: 7px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.movie-info button:hover {
+    opacity: 0.9;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+    .movies {
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .movie-card img {
+        height: 240px;
+    }
+
+    .page-title {
+        margin: 0 20px;
+        font-size: 22px;
+    }
+}
+/* ============================
+   MOVIE DETAIL PAGE
+============================ */
+
+.movie-detail-wrapper {
+    display: flex;
+    gap: 40px;
+    padding: 40px 60px;
+    background: #f9fafb;
+}
+
+.movie-detail-poster img {
+    width: 240px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.movie-detail-info h1 {
+    font-size: 34px;
+    margin-bottom: 12px;
+    color: #111827;
+}
+
+.movie-meta {
+    font-size: 14px;
+    color: #6b7280;
+    margin-bottom: 10px;
+}
+
+/* TAGS */
+.movie-tags {
+    margin-bottom: 12px;
+}
+
+.movie-tags span {
+    display: inline-block;
+    background: #e11d48;
+    color: #ffffff;
+    font-size: 12px;
+    padding: 4px 12px;
+    border-radius: 20px;
+    margin-right: 8px;
+}
+
+.movie-language {
+    display: inline-block;
+    background: #e5e7eb;
+    color: #111827;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.book-ticket-btn {
+    background: #e11d48;
+    border: none;
+    color: white;
+    padding: 12px 28px;
+    font-size: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.book-ticket-btn:hover {
+    background: #be123c;
+}
+
+/* ABOUT MOVIE */
+.about-movie {
+    padding: 30px 60px;
+    background: #ffffff;
+}
+
+.about-movie h2 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.about-movie p {
+    font-size: 14px;
+    color: #374151;
+    max-width: 800px;
+}
+
+/* CAST (NAMES ONLY) */
+.cast-section {
+    padding: 30px 60px;
+    background: #f9fafb;
+}
+
+.cast-section h2 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.cast-names {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.cast-names li {
+    font-size: 14px;
+    color: #374151;
+    background: #e5e7eb;
+    padding: 6px 14px;
+    border-radius: 20px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .movie-detail-wrapper {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .movie-detail-poster img {
+        width: 200px;
+    }
+}
+/* ============================
+   THEATRE DETAILS PAGE
+============================ */
+
+.theater-page {
+    background: linear-gradient(135deg, #eef2ff, #fdf4ff, #fff7ed);
+    color: #1f2933;
+}
+
+/* PAGE TITLE */
+.theater-page .page-title {
+    padding: 30px 50px 10px;
+    font-size: 24px;
+    color: #1e40af;
+}
+
+/* ACTION BAR */
+.theater-page .action-bar {
+    padding: 0 50px 20px;
+}
+
+.theater-page .add-btn {
+    background: linear-gradient(90deg, #2563eb, #7c3aed);
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 13px;
+    cursor: pointer;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.theater-page .add-btn:hover {
+    opacity: 0.9;
+}
+
+/* TABLE CONTAINER */
+.theater-page .table-container {
+    background: white;
+    margin: 0 50px 50px;
+    border-radius: 14px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+    overflow: hidden;
+}
+
+.theater-page table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.theater-page thead {
+    background: linear-gradient(90deg, #6366f1, #8b5cf6);
+    color: white;
+}
+
+.theater-page th,
+.theater-page td {
+    padding: 14px 16px;
+    text-align: left;
+    font-size: 14px;
+}
+
+.theater-page tbody tr {
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.theater-page tbody tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+.theater-page tbody tr:hover {
+    background-color: #eef2ff;
+}
+
+/* ACTION BUTTONS */
+.theater-page .actions button {
+    background: linear-gradient(90deg, #0ea5e9, #0284c7);
+    color: white;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-size: 13px;
+    cursor: pointer;
+    margin-right: 6px;
+}
+
+.theater-page .actions button:hover {
+    opacity: 0.9;
+}
+
+/* FOOTER */
+.theater-page footer {
+    background: linear-gradient(90deg, #020617, #1e293b);
+    color: #cbd5f5;
+    text-align: center;
+    padding: 16px;
+    font-size: 13px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .theater-page .page-title,
+    .theater-page .action-bar,
+    .theater-page .table-container {
+        margin: 20px;
+        padding: 0;
+    }
+}
+/* ============================
+   SEAT SELECTION PAGE
+============================ */
+
+.seat-page {
+    background: linear-gradient(135deg, #eef2ff, #fdf4ff, #fff7ed);
+    color: #1f2933;
+}
+
+/* PAGE TITLE */
+.seat-page .page-title {
+    padding: 30px 50px 10px;
+    font-size: 24px;
+    color: #1e40af;
+    text-align: center;
+}
+
+/* SCREEN LABEL */
+.seat-page .screen-label {
+    text-align: center;
+    margin: 20px auto 30px;
+    width: 70%;
+    padding: 8px;
+    background: linear-gradient(90deg, #e5e7eb, #f8fafc);
+    border-radius: 8px;
+    font-weight: bold;
+    color: #334155;
+    letter-spacing: 1px;
+}
+
+/* SEATS */
+.seat-page .seats-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.seat-page .seat {
+    width: 36px;
+    height: 36px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    color: white;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.seat-page .seat.available {
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+}
+
+.seat-page .seat.booked {
+    background: linear-gradient(135deg, #ef4444, #dc2626);
+    cursor: not-allowed;
+}
+
+.seat-page .seat:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* ACTION BUTTON */
+.seat-page .action-btn {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.seat-page .action-btn button {
+    background: linear-gradient(90deg, #2563eb, #7c3aed);
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 25px;
+    font-size: 14px;
+    cursor: pointer;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.seat-page .action-btn button:hover {
+    opacity: 0.9;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .seat-page .screen-label {
+        width: 90%;
+    }
+}
+/* ============================
+   MY BOOKINGS PAGE
+============================ */
+
+.booking-page {
+    background: linear-gradient(135deg, #eef2ff, #fdf4ff, #fff7ed);
+    color: #1f2933;
+}
+
+/* PAGE TITLE */
+.booking-page .page-title {
+    padding: 30px 50px 15px;
+    font-size: 24px;
+    color: #1e40af;
+}
+
+/* TABLE CONTAINER */
+.booking-page .table-container {
+    background: white;
+    margin: 0 50px 50px;
+    border-radius: 14px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+    overflow: hidden;
+}
+
+.booking-page table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.booking-page thead {
+    background: linear-gradient(90deg, #6366f1, #8b5cf6);
+    color: white;
+}
+
+.booking-page th,
+.booking-page td {
+    padding: 14px 16px;
+    text-align: left;
+    font-size: 14px;
+}
+
+.booking-page tbody tr {
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.booking-page tbody tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+.booking-page tbody tr:hover {
+    background-color: #eef2ff;
+}
+
+/* AMOUNT */
+.booking-page .amount {
+    font-weight: bold;
+    color: #16a34a;
+}
+
+/* ACTION BUTTONS */
+.booking-page .btn-view {
+    background: linear-gradient(90deg, #0ea5e9, #0284c7);
+    color: white;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-size: 13px;
+    cursor: pointer;
+    margin-right: 6px;
+}
+
+.booking-page .btn-download {
+    background: linear-gradient(90deg, #22c55e, #16a34a);
+    color: white;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.booking-page .btn-view:hover,
+.booking-page .btn-download:hover {
+    opacity: 0.9;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .booking-page .page-title,
+    .booking-page .table-container {
+        margin: 20px;
+    }
+}
